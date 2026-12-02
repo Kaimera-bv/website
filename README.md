@@ -1,6 +1,6 @@
 # kaimera.dev
 
-Source for [kaimera.dev](https://kaimera.dev) — Astro + React + Tailwind, with interactive demos (deck.gl / MapLibre).
+Source for [kaimera.dev](https://kaimera.dev) — Astro + React + Tailwind, with interactive demos (the 3D terminal is [portscape](../portscape), vendored in `src/vendor/portscape/` with its data in `public/portscape/`).
 
 ```sh
 npm install
