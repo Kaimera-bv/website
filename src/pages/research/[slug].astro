@@ -41,7 +41,7 @@ const dateLabel = date.toLocaleDateString("en-GB", { day: "numeric", month: "lon
     <!-- Key numbers -->
     {
       keyNumbers.length > 0 && (
-        <div class="mt-10 grid gap-4 sm:grid-cols-3">
+        <div class={`mt-10 grid gap-4 ${keyNumbers.length === 4 ? "sm:grid-cols-2" : "sm:grid-cols-3"}`}>
           {keyNumbers.map((n) => (
             <div class="rounded-xl border border-[var(--color-border-solid)] bg-[var(--color-surface)] p-5">
               <p class="font-mono text-3xl font-bold tracking-tight text-[var(--color-ink)]">{n.value}</p>
